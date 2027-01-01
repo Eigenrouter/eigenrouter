@@ -46,8 +46,8 @@ Join our Discord server @ [https://discord.gg/jfwsQUgU9e](https://discord.gg/jfw
 ## pfSense
 
 ### KPN
-* [pfSense without seperate TV VLAN](/guides/pfsense/kpn/pfSense-without-vlan.md)
-* [pfSense with seperate TV VLAN](/guides/pfsense/kpn/pfSense-with-vlan.md)
+* [pfSense without separate TV VLAN](/guides/pfsense/kpn/pfSense-without-vlan.md)
+* [pfSense with separate TV VLAN](/guides/pfsense/kpn/pfSense-with-vlan.md)
 * [pfSense KPN IPv6](/guides/pfsense/kpn/pfSense-ipv6.md)
 
 ## OPNsense
